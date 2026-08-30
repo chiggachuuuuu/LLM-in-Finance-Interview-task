@@ -1,2 +1,3 @@
 __pycache__/
 *.py[cod]
+coding-practice/investment_fund_deposit/*.csv
